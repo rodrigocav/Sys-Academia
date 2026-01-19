@@ -1,0 +1,28 @@
+# --- NetBeans Specific ---
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+.nb-gradle/
+
+# --- Compiled Java Files ---
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+
+# --- Logs and Temporary Files ---
+*.log
+tmp/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- Database / Sensitive Info ---
+# Se você tiver arquivos de configuração de banco com senhas locais
+config.properties
